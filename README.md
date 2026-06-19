@@ -1,0 +1,2 @@
+# How-ISO-13485-Lead-Implementer-Certification-Builds-Medical-Device-Compliance-Skill
+ISO 13485 Lead Implementer Certification helps professionals develop essential medical device compliance skills, including quality management system implementation, risk management, documentation control, supplier management, and regulatory compliance. It prepares individuals to support certification readiness and quality improvement initiatives.
